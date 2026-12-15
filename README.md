@@ -1,66 +1,45 @@
-
 # Hi, I'm Jonathan Hernandez 👋
 
 ### Full-Stack Developer in Training
 
 🎓 Currently studying Full-Stack Development with VetBoss.
 
-I'm building my foundation in software development and learning to create modern, functional, and user-friendly web applications.
+I'm building my foundation in software development through hands-on projects, continuous learning, and practical problem-solving.
 
-My long-term goal is to become a Senior Full-Stack Developer and contribute to applications that solve real-world problems.
+My long-term goal is to become a Senior Full-Stack Developer and create applications that solve real-world problems.
+
+## 🎓 Education & Certifications
+
+- **COITB — HTML.CSS Web Designer**
+- Currently studying Full-Stack Development with VetBoss.
 
 ## 🚀 About Me
 
 - 🎓 Full-Stack Development student at VetBoss
-- 💻 Learning frontend and backend development
-- 🌱 Practicing programming through hands-on projects
-- 🎯 Working toward becoming a professional software developer
-- 📚 Dedicated to continuous learning and improvement
+- 🏅 Certified HTML.CSS Web Designer through COITB
+- 💻 Developing my skills in frontend and backend programming
+- 🌱 Learning through hands-on projects
+- 🧩 Interested in building practical, user-friendly applications
+- 🎯 Working toward becoming a professional Full-Stack Developer
 
 ## 🛠️ Technologies I'm Learning
 
-### Frontend
+**Frontend**
 - HTML5
 - CSS3
 - JavaScript
 - React
 
-### Backend
+**Backend**
 - Python
 
-### Databases
+**Databases**
 - SQL
 - MySQL
 
-## 📂 My Projects
+## 📂 Featured Projects
 
-### Barbershop Website
-A website project focused on business presentation and web development.
+### Hernandez Income Tax
+A bilingual English and Spanish business website featuring responsive design, tax service information, and an interactive language switcher.
 
-[View Repository](https://github.com/jonathan3385/barbershop-website)
-
-### Basic Website Project
-A project exploring website development and JavaScript functionality.
-
-[View Repository](https://github.com/jonathan3385/Basic-Website-Project)
-
-### JavaScript Learning
-A collection of JavaScript exercises and practice projects.
-
-[View Repository](https://github.com/jonathan3385/JS-Learning-Dec2026)
-
-## 🎯 My Goals
-
-- Strengthen my programming fundamentals.
-- Develop frontend and backend applications.
-- Learn database management and API development.
-- Build complete full-stack applications.
-- Grow into a professional Senior Full-Stack Developer.
-
-## 🤝 Connect With Me
-
-- GitHub: [@jonathan3385](https://github.com/jonathan3385)
-
----
-
-⭐ Thanks for visiting my profile!
+[View Repository](https
